@@ -1,4 +1,4 @@
-# Support de formation : Fiches réflexes et alertes
+# Formation fiches et alertes (2h)
 
 - **Public :** les deux techniciens maintenance
 - **Équipement concerné :** capteurs vibratoires (Réducteur axe 2, Ventilateur four, puis Broche / Convoyeur en Lot 2)
