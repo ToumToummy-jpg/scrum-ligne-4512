@@ -1,27 +1,23 @@
-# Règle GMAO : Saisie obligatoire de la cause à la clôture
+# Fiche Réflexe : Alerte Vibration — Réducteur Axe 2
 
-- **Objectif** : Supprimer les demandes clôturées sans motif (15 sur 24 au cours des 12 derniers mois) afin de fiabiliser l'analyse des pannes sur la ligne OF 4512.
+- **Équipement** : Réducteur de l'axe 2 — Cellule robotisée (Ligne OF 4512)
+- **Déclencheur** : Vibration > 4,5 mm/s maintenue pendant 3 heures (demande GMAO automatique)
+- **Durée totale estimée** : 8 minutes
 
-## 1. Règle de blocage à la clôture
-- [ ] Le champ **`Cause de l'intervention`** est **obligatoire** pour passer une demande au statut `Clôturée`.
-- [ ] Toute tentative de clôture avec un champ vide est bloquée avec le message : `[BLOQUÉ] Veuillez sélectionner une cause dans la liste avant de clôturer.`
+## 1. Sécurité et Consignation (OBLIGATOIRE)
+- [ ] Mettre la cellule robotisée en arrêt de sécurité et effectuer la **consignation électrique/mécanique** avant toute entrée en zone.
+- [ ] Porter les EPI adaptés (chaussures, lunettes, gants, protection auditive).
 
-## 2. Liste déroulante des causes standardisées
-1. `Usure mécanique / vieillissement`
-2. `Désalignement / déréglage` (ex. bande de convoyeur)
-3. `Défaut de lubrification / graissage`
-4. `Défaut capteur / communication (capteur figé)`
-5. `Encrassement / corps étranger`
-6. `Erreur opérateur / mauvais réglage`
-7. `Fausse alerte / seuil à ajuster`
+## 2. Vérifications dans l'ordre
+1. **Contrôle sensoriel à distance (avant consignation)** *(2 min)* : Écouter l'absence de claquement ou de grincement anormal et vérifier visuellement l'absence de fuite d'huile sous le réducteur.
+2. **Contrôle mécanique après consignation** *(3 min)* : Vérifier la température du carter (absence d'échauffement excessif) et le serrage des fixations du réducteur sur l'axe 2.
+3. **Vérification de la tendance GMAO / supervision** *(3 min)* : Consulter l'historique horaire des vibrations pour vérifier s'il s'agit d'un pic ponctuel ou d'une dérive continue.
 
-## 3. Procès-verbal de test (3 demandes types)
-
-| N° Test | Scénario testé | Cause sélectionnée | Résultat |
-| :--- | :--- | :--- | :--- |
-| **Test 1** | Clôture sans saisir de cause | *(Vide)* | `[OK]` Clôture bloquée par la GMAO |
-| **Test 2** | Déraillement bande convoyeur | `Désalignement / déréglage` | `[OK]` Clôture validée et enregistrée |
-| **Test 3** | Perte signal horaire capteur | `Défaut capteur / communication` | `[OK]` Clôture validée et enregistrée |
+## 3. Quand appeler le responsable maintenance ?
+- **[CRITIQUE] Appel immédiat du responsable** si :
+  - La vibration reste **> 4,5 mm/s** après vérification ;
+  - Vous constatez une **fuite d'huile**, un **jeu mécanique**, un **bruit anormal** ou un **échauffement**.
+- **[OK] Reprise sous surveillance** si : la vibration est redescendue **≤ 4,5 mm/s** sans anomalie physique (noter le constat dans la GMAO).
 
 ---
-*Relu par : Tom MARBEUHAN*
+*Relu par : Lucas FAYE*
