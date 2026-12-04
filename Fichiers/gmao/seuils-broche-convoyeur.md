@@ -52,4 +52,4 @@
 - **Date de mise en production GMAO** : `____ / ____ / 2026`
 
 ---
-*Relu par : [Prénom NOM du relecteur]*
+*Relu par : lucas
